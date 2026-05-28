@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live-Show AI-Агентов · Влад Ясько · 05.06 в 18:00 по Киеву</title>
+  <meta name="description" content="Как собрать бизнес с нуля с помощью AI за 1 вечер. Покажу систему из AI-агентов, которые зарабатывают мне 1000 $ / день. 05.06 в 18:00 по Киеву." />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Live-Show AI-Агентов · Влад Ясько · 05.06" />
+  <meta property="og:description" content="Как собрать бизнес с нуля с помощью AI за 1 вечер" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css?v=20260527o">
+</head>
+<body>
+
+<!-- ============================================
+     BG ANIMATION — fixed, behind everything
+     ============================================ -->
+<div class="bg-anim" aria-hidden="true">
+  <!-- Grid pulse -->
+  <svg class="bg-grid" preserveAspectRatio="none" viewBox="0 0 100 100">
+    <defs>
+      <pattern id="gridPattern" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+        <path d="M 6 0 L 0 0 0 6" fill="none" stroke="currentColor" stroke-width="0.08"/>
+      </pattern>
+    </defs>
+    <rect width="100" height="100" fill="url(#gridPattern)"/>
+  </svg>
+
+  <!-- Slow drifting yellow particles -->
+  <svg class="bg-particles" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1000 1000">
+    <g fill="var(--accent)">
+      <circle cx="120"  cy="180" r="2.2"><animate attributeName="opacity" values="0;1;0" dur="11s" begin="0s" repeatCount="indefinite"/></circle>
+      <circle cx="780"  cy="120" r="2.4"><animate attributeName="opacity" values="0;0.95;0" dur="13s" begin="2s" repeatCount="indefinite"/></circle>
+      <circle cx="450"  cy="320" r="1.9"><animate attributeName="opacity" values="0;0.9;0" dur="10s" begin="3s" repeatCount="indefinite"/></circle>
+      <circle cx="900"  cy="500" r="2.6"><animate attributeName="opacity" values="0;1;0" dur="14s" begin="1s" repeatCount="indefinite"/></circle>
+      <circle cx="180"  cy="600" r="2.0"><animate attributeName="opacity" values="0;0.95;0" dur="12s" begin="4s" repeatCount="indefinite"/></circle>
+      <circle cx="640"  cy="780" r="2.3"><animate attributeName="opacity" values="0;0.9;0" dur="15s" begin="6s" repeatCount="indefinite"/></circle>
+      <circle cx="320"  cy="880" r="1.7"><animate attributeName="opacity" values="0;1;0" dur="9s"  begin="5s" repeatCount="indefinite"/></circle>
+      <circle cx="850"  cy="920" r="2.1"><animate attributeName="opacity" values="0;0.85;0" dur="13s" begin="7s" repeatCount="indefinite"/></circle>
+      <circle cx="60"   cy="420" r="1.6"><animate attributeName="opacity" values="0;0.9;0" dur="16s" begin="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="540"  cy="560" r="2.0"><animate attributeName="opacity" values="0;1;0" dur="12s" begin="8s" repeatCount="indefinite"/></circle>
+      <circle cx="250"  cy="280" r="1.5"><animate attributeName="opacity" values="0;0.85;0" dur="14s" begin="3.5s" repeatCount="indefinite"/></circle>
+      <circle cx="720"  cy="350" r="1.8"><animate attributeName="opacity" values="0;0.9;0" dur="11s" begin="6.5s" repeatCount="indefinite"/></circle>
+      <circle cx="380"  cy="500" r="1.4"><animate attributeName="opacity" values="0;0.8;0" dur="13s" begin="9s" repeatCount="indefinite"/></circle>
+      <circle cx="820"  cy="680" r="2.2"><animate attributeName="opacity" values="0;0.95;0" dur="10s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <circle cx="150"  cy="780" r="1.7"><animate attributeName="opacity" values="0;0.9;0" dur="15s" begin="4.5s" repeatCount="indefinite"/></circle>
+      <circle cx="470"  cy="120" r="1.6"><animate attributeName="opacity" values="0;0.85;0" dur="12s" begin="7.5s" repeatCount="indefinite"/></circle>
+      <circle cx="660"  cy="50"  r="1.8"><animate attributeName="opacity" values="0;0.9;0" dur="11s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <circle cx="940"  cy="240" r="1.5"><animate attributeName="opacity" values="0;0.8;0" dur="14s" begin="5.5s" repeatCount="indefinite"/></circle>
+      <circle cx="40"   cy="900" r="2.0"><animate attributeName="opacity" values="0;1;0" dur="13s" begin="8.5s" repeatCount="indefinite"/></circle>
+      <circle cx="580"  cy="950" r="1.6"><animate attributeName="opacity" values="0;0.85;0" dur="10s" begin="2.8s" repeatCount="indefinite"/></circle>
+    </g>
+    <!-- Slow horizontal scan line -->
+    <rect class="bg-scanline" x="0" y="0" width="1000" height="60" fill="var(--accent)" opacity="0">
+      <animate attributeName="y" values="-100;1100" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.05;0" dur="18s" repeatCount="indefinite"/>
+    </rect>
+  </svg>
+</div>
+
+<!-- ============================================
+     SECTION 1 — HERO
+     ============================================ -->
+<section class="section hero" id="hero">
+
+  <!-- Yellow laser radial bg -->
+  <div class="hero-laser" aria-hidden="true">
+    <svg viewBox="-100 -100 200 200" preserveAspectRatio="none">
+      <defs>
+        <radialGradient id="laser-grad">
+          <stop offset="0%" stop-color="rgba(253,213,6,0.45)" />
+          <stop offset="100%" stop-color="transparent" />
+        </radialGradient>
+      </defs>
+      <g stroke="url(#laser-grad)" stroke-width="0.4">
+        <line x1="0" y1="0" x2="100" y2="0"/>
+        <line x1="0" y1="0" x2="87" y2="50"/>
+        <line x1="0" y1="0" x2="50" y2="87"/>
+        <line x1="0" y1="0" x2="0" y2="100"/>
+        <line x1="0" y1="0" x2="-50" y2="87"/>
+        <line x1="0" y1="0" x2="-87" y2="50"/>
+        <line x1="0" y1="0" x2="-100" y2="0"/>
+        <line x1="0" y1="0" x2="-87" y2="-50"/>
+        <line x1="0" y1="0" x2="-50" y2="-87"/>
+        <line x1="0" y1="0" x2="0" y2="-100"/>
+        <line x1="0" y1="0" x2="50" y2="-87"/>
+        <line x1="0" y1="0" x2="87" y2="-50"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="container">
+    <!-- Top meta row — INSIDE container so it aligns with h1 -->
+    <div class="hero-top">
+      <div class="hero-badge">Практическое live-show AI-агентов</div>
+      <div class="hero-date">5.06 в&nbsp;18:00 по&nbsp;Киеву</div>
+    </div>
+
+    <div class="hero-grid">
+
+      <!-- Left: content -->
+      <div class="reveal">
+        <h1 class="display-1">
+          Как собрать бизнес с&nbsp;нуля с&nbsp;помощью AI за&nbsp;1&nbsp;<span class="accent">вечер</span>
+        </h1>
+
+        <p class="lead hero-lead">
+          Покажу систему из AI-агентов, которые зарабатывают мне 1000 $ / день,
+          без выходных и выгорания. Выберу нишу из чата эфира и создам такую же
+          систему на ваших глазах.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://t.me/yasko_aimarketolog_bot?start=6a0e987c62247016f50c54aa" class="btn-pill" target="_blank" rel="noopener">
+            <span class="inner">
+              Получить доступ
+              <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z"/></svg></span>
+            </span>
+          </a>
+        </div>
+
+        <div class="hero-disclaimer">
+          БЕСПЛАТНО · БЕЗ КАРТ · 05.06 · 18:00 KYIV
+        </div>
+
+        <!-- Bonus callout -->
+        <div class="bonus-callout">
+          <div class="icon">
+            <svg class="bonus-viz" viewBox="0 0 140 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <pattern id="bv-grid" width="6" height="6" patternUnits="userSpaceOnUse">
+                  <circle cx="3" cy="3" r="0.4" fill="#4f4541" opacity="0.5"/>
+                </pattern>
+                <radialGradient id="bv-glow">
+                  <stop offset="0%" stop-color="#fdd506" stop-opacity="0.55"/>
+                  <stop offset="60%" stop-color="#fdd506" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#fdd506" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Background dot grid -->
+              <rect width="140" height="120" fill="url(#bv-grid)"/>
+
+              <!-- INPUT: gift box that opens periodically -->
+              <g transform="translate(18, 60)">
+                <!-- Sparkles around the gift -->
+                <g fill="#fdd506" stroke="none">
+                  <path d="M-12 -10 L-11.4 -11.2 L-10.8 -10 L-11.4 -8.8 Z M-13 -10 L-11.4 -10 M-11.4 -11.6 L-11.4 -8.4">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M13 -8 L13.5 -8.9 L14 -8 L13.5 -7.1 Z M12.3 -8 L13.5 -8 M13.5 -9.2 L13.5 -6.8">
+                    <animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M-13 9 L-12.5 8.3 L-12 9 L-12.5 9.7 Z M-13.6 9 L-12.5 9 M-12.5 8 L-12.5 10">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+                  </path>
+                </g>
+
+                <!-- Box body -->
+                <rect x="-7" y="-1" width="14" height="9" fill="rgba(253,213,6,0.08)" stroke="#fdd506" stroke-width="1.4"/>
+                <!-- Vertical ribbon on body -->
+                <line x1="0" y1="-1" x2="0" y2="8" stroke="#fdd506" stroke-width="1.2"/>
+
+                <!-- Lid + bow (animated: lifts up and back) -->
+                <g>
+                  <animateTransform attributeName="transform" type="translate"
+                    values="0 0; 0 -4; 0 -4; 0 0; 0 0"
+                    keyTimes="0; 0.15; 0.3; 0.45; 1"
+                    dur="3.6s" repeatCount="indefinite"/>
+                  <!-- Lid -->
+                  <rect x="-8.5" y="-4" width="17" height="3.5" fill="rgba(253,213,6,0.15)" stroke="#fdd506" stroke-width="1.4"/>
+                  <line x1="0" y1="-4" x2="0" y2="-0.5" stroke="#fdd506" stroke-width="1.2"/>
+                  <!-- Bow loops -->
+                  <path d="M-2.5 -5.5 Q-5 -7 -3.5 -8.5 Q-1.5 -7.5 -2.5 -5.5 Z" fill="rgba(253,213,6,0.18)" stroke="#fdd506" stroke-width="1.2" stroke-linejoin="round"/>
+                  <path d="M2.5 -5.5 Q5 -7 3.5 -8.5 Q1.5 -7.5 2.5 -5.5 Z" fill="rgba(253,213,6,0.18)" stroke="#fdd506" stroke-width="1.2" stroke-linejoin="round"/>
+                  <!-- Bow knot -->
+                  <circle cx="0" cy="-6" r="1" fill="#fdd506"/>
+                </g>
+              </g>
+
+              <!-- Flow line: input → core -->
+              <line x1="32" y1="60" x2="58" y2="60" stroke="#fdd506" stroke-width="0.8" stroke-dasharray="2 2" stroke-opacity="0.55">
+                <animate attributeName="stroke-dashoffset" values="0;-8" dur="1s" repeatCount="indefinite"/>
+              </line>
+
+              <!-- Input → core particles -->
+              <circle r="1" fill="#fdd506" opacity="0.85">
+                <animateMotion path="M32,60 L58,60" dur="1.6s" begin="0s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0.95;0" dur="1.6s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1" fill="#fdd506" opacity="0.85">
+                <animateMotion path="M32,60 L58,60" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0.95;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+              </circle>
+
+              <!-- AI CORE (hexagon with pulsing halo + magic sparkles) -->
+              <g transform="translate(72, 60)">
+                <circle r="22" fill="url(#bv-glow)">
+                  <animate attributeName="r" values="20;28;20" dur="3s" repeatCount="indefinite"/>
+                </circle>
+                <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5"
+                         fill="rgba(253,213,6,0.06)" stroke="#fdd506" stroke-width="1.6"/>
+                <line x1="-5" y1="0" x2="5" y2="0" stroke="#fdd506" stroke-width="0.6" stroke-opacity="0.55"/>
+                <line x1="0" y1="-5" x2="0" y2="5" stroke="#fdd506" stroke-width="0.6" stroke-opacity="0.55"/>
+                <circle r="2.6" fill="#fdd506">
+                  <animate attributeName="opacity" values="0.55;1;0.55" dur="2s" repeatCount="indefinite"/>
+                </circle>
+                <!-- Magic sparkles around the core -->
+                <g fill="#fdd506" stroke="none">
+                  <path d="M-17 -8 L-16.5 -8.8 L-16 -8 L-16.5 -7.2 Z M-17.6 -8 L-16.5 -8 M-16.5 -9 L-16.5 -7">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M16 -10 L16.6 -11.2 L17.2 -10 L16.6 -8.8 Z M15.4 -10 L17.8 -10 M16.6 -11.6 L16.6 -8.4">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M0 -19 L0.5 -19.8 L1 -19 L0.5 -18.2 Z M-0.6 -19 L1.6 -19 M0.5 -20 L0.5 -18">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.3s" repeatCount="indefinite"/>
+                  </path>
+                </g>
+              </g>
+
+              <!-- OUTPUT CARDS (Reel / Post / Carousel) -->
+              <g transform="translate(102, 30)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+                </rect>
+                <polygon points="8,5 8,11 14,8" fill="#fdd506">
+                  <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+                </polygon>
+              </g>
+              <g transform="translate(102, 52)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+                </rect>
+                <line x1="3" y1="5" x2="19" y2="5" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.7"/>
+                <line x1="3" y1="8" x2="15" y2="8" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.5"/>
+                <line x1="3" y1="11" x2="17" y2="11" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.6"/>
+              </g>
+              <g transform="translate(102, 74)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" begin="1s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="3" y="4" width="4" height="8" fill="#fdd506" opacity="0.95"/>
+                <rect x="9" y="4" width="4" height="8" fill="#fdd506" opacity="0.6"/>
+                <rect x="15" y="4" width="4" height="8" fill="#fdd506" opacity="0.3"/>
+              </g>
+
+              <!-- Core → cards particles -->
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,48 102,38" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,60 102,60" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,72 102,82" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+          <div class="text">
+            <small>Сразу после регистрации получите:</small>
+            <p>AI-сотрудника, который создаёт вирусный контент: Reels, посты,
+            карусели, статьи из любого источника.</p>
+          </div>
+          <div class="bonus-ribbon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12v10H4V12"/>
+              <path d="M2 7h20v5H2z"/>
+              <path d="M12 22V7"/>
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+            <span>Подарок · Бонус</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: AI assistant visual -->
+      <aside class="hero-visual reveal">
+        <img src="assets/hero-bonus.png?v=vladhero" alt="Влад Ясько" class="hero-visual-img" loading="eager" />
+      </aside>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ============================================
+     SECTION 2 — AUDIENCE (4 personas)
+     ============================================ -->
+<section class="section audience" id="audience">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="eyebrow">ǀ AUDIENCE / 4 PERSONAS</div>
+      <h2 class="display-1">
+        Если ты узнаёшь себя&nbsp;—<br>
+        этот&nbsp;эфир <span class="accent">для&nbsp;тебя.</span>
+      </h2>
+    </div>
+
+    <div class="persona-grid reveal">
+
+      <!-- Persona 01 -->
+      <article class="persona">
+        <header class="persona-head">
+          <span class="persona-num">01</span>
+          <span class="persona-tag">эксперт / наставник</span>
+        </header>
+        <ul class="persona-list">
+          <li>Ты = весь бизнес. Без тебя ничего не работает</li>
+          <li>Чтобы заработать больше, нужно работать больше</li>
+          <li>Контент съедает по 3–4 часа в день</li>
+          <li>Платишь подрядчикам $2–3K в месяц и каждый раз ждёшь правок</li>
+          <li>Пробовал ChatGPT — generic тексты, никакой системы</li>
+        </ul>
+      </article>
+
+      <!-- Persona 02 -->
+      <article class="persona">
+        <header class="persona-head">
+          <span class="persona-num">02</span>
+          <span class="persona-tag">маркетолог / продюсер</span>
+        </header>
+        <ul class="persona-list">
+          <li>Ведёшь 2–3 проекта и упёрся в потолок</li>
+          <li>Чтобы больше зарабатывать — нужно больше работать. И выгорать</li>
+          <li>Видишь, как кто-то делает то же самое в 10 раз быстрее с AI</li>
+          <li>Понимаешь, что отстаёшь — но не знаешь, с какой стороны зайти</li>
+        </ul>
+      </article>
+
+      <!-- Persona 03 -->
+      <article class="persona">
+        <header class="persona-head">
+          <span class="persona-num">03</span>
+          <span class="persona-tag">предприниматель</span>
+        </header>
+        <ul class="persona-list">
+          <li>Сам продаёшь, сам закрываешь задачи, сам тушишь пожары</li>
+          <li>Команда есть, но без тебя всё тормозит</li>
+          <li>Отпуск = просадка по деньгам</li>
+          <li>Видишь, как AI вычищает рынок — и боишься остаться за бортом</li>
+        </ul>
+      </article>
+
+      <!-- Persona 04 -->
+      <article class="persona">
+        <header class="persona-head">
+          <span class="persona-num">04</span>
+          <span class="persona-tag">«ищущий» / в поиске ниши</span>
+        </header>
+        <ul class="persona-list">
+          <li>Понимаешь: классический инфобиз умирает</li>
+          <li>Не знаешь, с чего начать — и боишься, что «не технарь»</li>
+          <li>Подруга показала свой AI-продукт — захотелось так же</li>
+          <li>Ждёшь «правильного момента». А он уже прошёл</li>
+        </ul>
+      </article>
+
+    </div>
+
+    <p class="audience-summary reveal">
+      Ты уже слышал про AI. Но у тебя <strong>нет системы.</strong><span class="break-desktop"><br></span> Поэтому ты теряешь время и деньги каждый день.
+    </p>
+
+    <div class="audience-cta-wrap reveal">
+      <a href="https://t.me/yasko_aimarketolog_bot?start=6a0e987c62247016f50c54aa" class="btn-pill" target="_blank" rel="noopener">
+        <span class="inner">
+          Получить доступ
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z"/></svg></span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     SECTION 3 — FORMAT
+     ============================================ -->
+<section class="section format" id="format">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="eyebrow">ǀ FORMAT / RAW LIVE</div>
+      <h2 class="display-1">
+        Это не лекция<br>
+        и не <span class="accent">презентация.</span>
+      </h2>
+    </div>
+
+    <p class="format-body reveal">
+      Это <strong style="color: var(--fg);">реалити. Импровизация. Ваш проект. Моя реализация.</strong><br>
+      Никакой подготовки. Импровизация в моменте. Всё может пойти не так.
+      Нейронка может зависнуть. Я могу обосраться на сцене.
+    </p>
+
+    <p class="format-body reveal" style="margin-top: var(--sp-sm);">
+      Если зайдёт — у одного из вас через 30 минут будет работающий бизнес.
+      Если нет — поугораем вместе.
+    </p>
+  </div>
+</section>
+
+
+<!-- ============================================
+     SECTION 4 — STAGES (mini blueprint diagram)
+     ============================================ -->
+<section class="section stages" id="stages">
+  <div class="container">
+
+    <div class="reveal">
+      <div class="eyebrow">Stages</div>
+      <h2 class="display-1">
+        Какие этапы создания бизнеса мы пройдём прямо <span class="accent">в&nbsp;эфире.</span>
+      </h2>
+      <p class="stages-lead">
+        Берём реального человека из зрителей. Запускаем AI-систему на его бизнесе.
+        Без кода. Без программистов. Без подготовки.
+      </p>
+    </div>
+
+    <div class="blueprint reveal">
+      <div class="blueprint-head">
+        <span>Процесс эфира</span>
+        <span>05.06.2026</span>
+      </div>
+
+      <div class="blocks">
+
+        <!-- BLOCK 01 -->
+        <div class="block">
+          <div class="block-label">BLOCK · 01</div>
+          <h3 class="block-title">Исследование рынка</h3>
+          <div class="block-subtitle">market_scan · parallel</div>
+          <p class="block-body">
+            Конкуренты, аудитория, тренды, цены. То, что аналитик собирал бы
+            2 недели — три нейронки соберут параллельно. Прямо со сцены.
+          </p>
+        </div>
+
+        <div class="arrow">→</div>
+
+        <!-- BLOCK 02 — CORE -->
+        <div class="block core">
+          <div class="block-label">★ BLOCK · 02 · CORE</div>
+          <h3 class="block-title">Маркетинговая стратегия</h3>
+          <div class="block-subtitle">hormozi · hunt · dna</div>
+          <p class="block-body">
+            ДНК аудитории + лестница Ханта + оффер по методологии Алекса Хормози.
+            AI-сотрудники, в которых зашиты 14 лет моего опыта, сделают это сами.
+          </p>
+        </div>
+
+        <div class="arrow">→</div>
+
+        <!-- BLOCK 03 -->
+        <div class="block">
+          <div class="block-label">BLOCK · 03</div>
+          <h3 class="block-title">Привлечение клиентов</h3>
+          <div class="block-subtitle">voice → code → site</div>
+          <p class="block-body">
+            Живой сайт с анимациями. От прототипа до задеплоенного — без дизайнера,
+            без верстальщика. Просто голос → код → сайт онлайн.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Token stream timeline -->
+      <div class="token-stream">
+        <div class="token-stream-label">token_stream · live generation</div>
+        <div class="token-bars" id="token-bars"></div>
+        <div class="token-timeline">
+          <span>t = 0</span>
+          <span>real client → real $</span>
+          <span>t ≈ 2h</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stages-cta-wrap reveal">
+      <a href="https://t.me/yasko_aimarketolog_bot?start=6a0e987c62247016f50c54aa" class="btn-pill" target="_blank" rel="noopener">
+        <span class="inner">
+          Получить доступ
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z"/></svg></span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     SECTION 5 — AUTHOR (Vlad Yasko + Timeline)
+     ============================================ -->
+<section class="section author" id="author">
+  <div class="container">
+    <div class="author-grid">
+
+      <!-- Left: heading + timeline -->
+      <div class="reveal">
+        <div class="eyebrow">Спикер</div>
+        <h2 class="display-1">
+          Влад <span class="accent">Ясько.</span>
+        </h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <div class="timeline-tag">
+              <span class="timeline-year">2012 → 2024</span>
+              <span class="timeline-status">· 14 лет</span>
+            </div>
+            <h3 class="timeline-title">В практике маркетинга</h3>
+            <p class="timeline-body">
+              Не теоретик — <em>работающий маркетолог.</em> Доход в пике
+              <em>$20–50K/мес.</em> Команды, агентства, продюсеры,
+              бесконечные подрядчики.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-tag">
+              <span class="timeline-year">2024</span>
+              <span class="timeline-status">· Bottom out</span>
+            </div>
+            <h3 class="timeline-title">Выгорание. Финансовые провалы</h3>
+            <p class="timeline-body">
+              <span class="quote">«Был в жопе, не справился с нагрузкой и
+              поражениями. Исчезал из инфополя.»</span> Не на пьедестале —
+              в окопах.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-tag">
+              <span class="timeline-year">2025</span>
+              <span class="timeline-status">· Reset</span>
+            </div>
+            <h3 class="timeline-title">Перезагрузка через AI-стек</h3>
+            <p class="timeline-body">
+              <span class="quote">«Вернулся с новым стеком и огнём в глазах.»</span>
+              Начал собирать собственную AI-инфраструктуру.
+              Один человек = команда из <em>12 подрядчиков.</em>
+            </p>
+          </div>
+
+          <div class="timeline-item proof">
+            <div class="timeline-tag">
+              <span class="timeline-year">2025</span>
+              <span class="timeline-status">· Proof</span>
+            </div>
+            <h3 class="timeline-title">Запуск с AI — <span class="accent">$120K</span></h3>
+            <p class="timeline-body">
+              Собственный кейс. Сын в 14 лет заработал <em>$300 за выходные через AI</em> —
+              доказательство, что технология стала доступной любому.
+            </p>
+          </div>
+
+          <div class="timeline-item now">
+            <div class="timeline-tag">
+              <span class="timeline-year">2026</span>
+              <span class="timeline-status">· Сейчас</span>
+            </div>
+            <h3 class="timeline-title">10, 20, 40 проектов — без разницы</h3>
+            <p class="timeline-body">
+              <span class="quote">«Я не обучаю маркетингу. Я даю инструменты,
+              которые делают маркетинг за тебя.»</span><br>
+              <em>280+ дней без выгорания.</em> Поток III — старт <em>11.06.26.</em>
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: photo placeholder (sticky, follows timeline on scroll) -->
+      <div class="author-photo-wrap">
+        <div class="author-photo">
+          <img src="assets/author-portrait.png?v=vladabout" alt="Влад Ясько" class="author-photo-img" loading="lazy" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     SECTION 6 — REGISTRATION
+     ============================================ -->
+<section class="section registration" id="registration">
+  <div class="container">
+
+    <div class="registration-grid">
+
+      <!-- LEFT: heading + lead + bonus + countdown -->
+      <div class="reg-content reveal">
+        <div class="eyebrow">Регистрация</div>
+        <h2 class="reg-h2">
+          Жду вас на живом шоу AI-агентов
+          <span class="accent">05.06 в&nbsp;18:00 по&nbsp;Киеву.</span>
+        </h2>
+
+        <p class="lead registration-lead">
+          На прямом эфире вы увидите, как за 2 часа собрать бизнес с AI:
+          от ниши до автоматизации. Вы получите решения, которые можно
+          внедрить сразу после эфира.
+        </p>
+
+        <div class="bonus-callout compact">
+          <div class="icon">
+            <svg class="bonus-viz" viewBox="0 0 140 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <pattern id="bv-grid" width="6" height="6" patternUnits="userSpaceOnUse">
+                  <circle cx="3" cy="3" r="0.4" fill="#4f4541" opacity="0.5"/>
+                </pattern>
+                <radialGradient id="bv-glow">
+                  <stop offset="0%" stop-color="#fdd506" stop-opacity="0.55"/>
+                  <stop offset="60%" stop-color="#fdd506" stop-opacity="0.16"/>
+                  <stop offset="100%" stop-color="#fdd506" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- Background dot grid -->
+              <rect width="140" height="120" fill="url(#bv-grid)"/>
+
+              <!-- INPUT: gift box that opens periodically -->
+              <g transform="translate(18, 60)">
+                <!-- Sparkles around the gift -->
+                <g fill="#fdd506" stroke="none">
+                  <path d="M-12 -10 L-11.4 -11.2 L-10.8 -10 L-11.4 -8.8 Z M-13 -10 L-11.4 -10 M-11.4 -11.6 L-11.4 -8.4">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="0s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M13 -8 L13.5 -8.9 L14 -8 L13.5 -7.1 Z M12.3 -8 L13.5 -8 M13.5 -9.2 L13.5 -6.8">
+                    <animate attributeName="opacity" values="0;1;0" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M-13 9 L-12.5 8.3 L-12 9 L-12.5 9.7 Z M-13.6 9 L-12.5 9 M-12.5 8 L-12.5 10">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+                  </path>
+                </g>
+
+                <!-- Box body -->
+                <rect x="-7" y="-1" width="14" height="9" fill="rgba(253,213,6,0.08)" stroke="#fdd506" stroke-width="1.4"/>
+                <!-- Vertical ribbon on body -->
+                <line x1="0" y1="-1" x2="0" y2="8" stroke="#fdd506" stroke-width="1.2"/>
+
+                <!-- Lid + bow (animated: lifts up and back) -->
+                <g>
+                  <animateTransform attributeName="transform" type="translate"
+                    values="0 0; 0 -4; 0 -4; 0 0; 0 0"
+                    keyTimes="0; 0.15; 0.3; 0.45; 1"
+                    dur="3.6s" repeatCount="indefinite"/>
+                  <!-- Lid -->
+                  <rect x="-8.5" y="-4" width="17" height="3.5" fill="rgba(253,213,6,0.15)" stroke="#fdd506" stroke-width="1.4"/>
+                  <line x1="0" y1="-4" x2="0" y2="-0.5" stroke="#fdd506" stroke-width="1.2"/>
+                  <!-- Bow loops -->
+                  <path d="M-2.5 -5.5 Q-5 -7 -3.5 -8.5 Q-1.5 -7.5 -2.5 -5.5 Z" fill="rgba(253,213,6,0.18)" stroke="#fdd506" stroke-width="1.2" stroke-linejoin="round"/>
+                  <path d="M2.5 -5.5 Q5 -7 3.5 -8.5 Q1.5 -7.5 2.5 -5.5 Z" fill="rgba(253,213,6,0.18)" stroke="#fdd506" stroke-width="1.2" stroke-linejoin="round"/>
+                  <!-- Bow knot -->
+                  <circle cx="0" cy="-6" r="1" fill="#fdd506"/>
+                </g>
+              </g>
+
+              <!-- Flow line: input → core -->
+              <line x1="32" y1="60" x2="58" y2="60" stroke="#fdd506" stroke-width="0.8" stroke-dasharray="2 2" stroke-opacity="0.55">
+                <animate attributeName="stroke-dashoffset" values="0;-8" dur="1s" repeatCount="indefinite"/>
+              </line>
+
+              <!-- Input → core particles -->
+              <circle r="1" fill="#fdd506" opacity="0.85">
+                <animateMotion path="M32,60 L58,60" dur="1.6s" begin="0s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0.95;0" dur="1.6s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1" fill="#fdd506" opacity="0.85">
+                <animateMotion path="M32,60 L58,60" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;0.95;0" dur="1.6s" begin="0.8s" repeatCount="indefinite"/>
+              </circle>
+
+              <!-- AI CORE (hexagon with pulsing halo + magic sparkles) -->
+              <g transform="translate(72, 60)">
+                <circle r="22" fill="url(#bv-glow)">
+                  <animate attributeName="r" values="20;28;20" dur="3s" repeatCount="indefinite"/>
+                </circle>
+                <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5"
+                         fill="rgba(253,213,6,0.06)" stroke="#fdd506" stroke-width="1.6"/>
+                <line x1="-5" y1="0" x2="5" y2="0" stroke="#fdd506" stroke-width="0.6" stroke-opacity="0.55"/>
+                <line x1="0" y1="-5" x2="0" y2="5" stroke="#fdd506" stroke-width="0.6" stroke-opacity="0.55"/>
+                <circle r="2.6" fill="#fdd506">
+                  <animate attributeName="opacity" values="0.55;1;0.55" dur="2s" repeatCount="indefinite"/>
+                </circle>
+                <!-- Magic sparkles around the core -->
+                <g fill="#fdd506" stroke="none">
+                  <path d="M-17 -8 L-16.5 -8.8 L-16 -8 L-16.5 -7.2 Z M-17.6 -8 L-16.5 -8 M-16.5 -9 L-16.5 -7">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M16 -10 L16.6 -11.2 L17.2 -10 L16.6 -8.8 Z M15.4 -10 L17.8 -10 M16.6 -11.6 L16.6 -8.4">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+                  </path>
+                  <path d="M0 -19 L0.5 -19.8 L1 -19 L0.5 -18.2 Z M-0.6 -19 L1.6 -19 M0.5 -20 L0.5 -18">
+                    <animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.3s" repeatCount="indefinite"/>
+                  </path>
+                </g>
+              </g>
+
+              <!-- OUTPUT CARDS (Reel / Post / Carousel) -->
+              <g transform="translate(102, 30)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/>
+                </rect>
+                <polygon points="8,5 8,11 14,8" fill="#fdd506">
+                  <animate attributeName="opacity" values="0.55;1;0.55" dur="3s" repeatCount="indefinite"/>
+                </polygon>
+              </g>
+              <g transform="translate(102, 52)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+                </rect>
+                <line x1="3" y1="5" x2="19" y2="5" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.7"/>
+                <line x1="3" y1="8" x2="15" y2="8" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.5"/>
+                <line x1="3" y1="11" x2="17" y2="11" stroke="#fdd506" stroke-width="0.9" stroke-opacity="0.6"/>
+              </g>
+              <g transform="translate(102, 74)">
+                <rect width="22" height="16" fill="rgba(253,213,6,0.04)" stroke="#fdd506" stroke-width="1">
+                  <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" begin="1s" repeatCount="indefinite"/>
+                </rect>
+                <rect x="3" y="4" width="4" height="8" fill="#fdd506" opacity="0.95"/>
+                <rect x="9" y="4" width="4" height="8" fill="#fdd506" opacity="0.6"/>
+                <rect x="15" y="4" width="4" height="8" fill="#fdd506" opacity="0.3"/>
+              </g>
+
+              <!-- Core → cards particles -->
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,48 102,38" dur="2.4s" begin="0s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,60 102,60" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.7s" repeatCount="indefinite"/>
+              </circle>
+              <circle r="1.5" fill="#fdd506">
+                <animateMotion path="M72,60 Q88,72 102,82" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.4s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+          </div>
+          <div class="text">
+            <small>Сразу после регистрации получите:</small>
+            <p>AI-сотрудника, который создаёт вирусный контент: Reels, посты,
+            карусели, статьи из любого источника.</p>
+          </div>
+          <div class="bonus-ribbon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12v10H4V12"/>
+              <path d="M2 7h20v5H2z"/>
+              <path d="M12 22V7"/>
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/>
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+            <span>Подарок · Бонус</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MIDDLE: arrow connector pointing to form (horizontal on desktop, vertical on mobile) -->
+      <div class="reg-connector" aria-hidden="true">
+        <span class="reg-connector-label">Оставьте заявку</span>
+        <span class="reg-connector-arrow horizontal">
+          <svg viewBox="0 0 220 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 6 C 60 28, 130 50, 210 38"/>
+            <path d="M198 28 L214 38 L200 52"/>
+          </svg>
+        </span>
+        <span class="reg-connector-arrow vertical">
+          <svg viewBox="0 0 24 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2 V24"/>
+            <path d="M6 18 L12 26 L18 18"/>
+          </svg>
+        </span>
+      </div>
+
+      <!-- RIGHT: form sidebar with countdown -->
+      <aside class="form-sidebar reveal">
+
+        <p class="form-headline">
+          Рынок меняется быстрее, чем большинство <strong>успевает адаптироваться.</strong>
+        </p>
+        <p class="form-sub">
+          Получите доступ к эфиру и будьте первыми, кто внедрит систему и
+          заберёт преимущество на годы вперёд.
+        </p>
+
+        <!-- Countdown inside form-sidebar -->
+        <div class="countdown-wrap sidebar-countdown">
+          <div class="countdown-label">До живого эфира осталось:</div>
+          <div class="countdown" id="countdown">
+            <div class="countdown-cell">
+              <div class="countdown-value" data-unit="days">—</div>
+              <div class="countdown-label-cell">дней</div>
+            </div>
+            <div class="countdown-cell">
+              <div class="countdown-value" data-unit="hours">—</div>
+              <div class="countdown-label-cell">часов</div>
+            </div>
+            <div class="countdown-cell">
+              <div class="countdown-value" data-unit="minutes">—</div>
+              <div class="countdown-label-cell">минут</div>
+            </div>
+            <div class="countdown-cell">
+              <div class="countdown-value" data-unit="seconds">—</div>
+              <div class="countdown-label-cell">секунд</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TELEGRAM URL — заміни на реальний коли user дасть -->
+        <a href="https://t.me/yasko_aimarketolog_bot?start=6a0e987c62247016f50c54aa" class="btn-pill form-cta" id="register-cta">
+          <span class="inner">
+            Получить доступ
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z"/></svg></span>
+          </span>
+        </a>
+
+        <p class="form-footer">
+          Регистрация бесплатная,<br>
+          без привязки карт и автосписаний
+        </p>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="site-footer">
+  <div class="container">
+    © 2026 · ВЛАД ЯСЬКО · AI-LIVE-SHOW · KYIV
+  </div>
+</footer>
+
+<!-- Mobile sticky bottom CTA (mobile-only, appears after hero) -->
+<!-- TELEGRAM URL — заміни на реальний коли user дасть -->
+<a class="mobile-cta" id="mobile-cta" href="https://t.me/yasko_aimarketolog_bot?start=6a0e987c62247016f50c54aa" aria-hidden="true">
+  <span class="inner">
+    Получить доступ
+    <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13 2 L3 14 L12 14 L11 22 L21 10 L12 10 L13 2 Z"/></svg></span>
+  </span>
+</a>
+
+<!-- Scripts -->
+<script src="main.js?v=20260527e"></script>
+</body>
+</html>

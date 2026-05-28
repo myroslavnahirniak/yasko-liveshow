@@ -1,0 +1,23 @@
+# Vercel
+.vercel/
+
+# macOS
+.DS_Store
+._.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies (none for static site, but just in case)
+node_modules/
+
+# Temporary
+*.tmp
+*.bak
