@@ -1,6 +1,6 @@
 /* ============================================
    Yasko Live-Show Landing — main.js
-   - Countdown timer to 05.06.2026 18:00 Kyiv (EEST = UTC+3)
+   - Countdown timer to 18.06.2026 18:00 Kyiv (EEST = UTC+3)
    - Scroll-reveal (IntersectionObserver)
    - Token-tick-flow bar generation
    - Mobile sticky bottom CTA show/hide
@@ -12,8 +12,8 @@
 
 const CONFIG = {
   // Дата та час live-show (Kyiv time, EEST = UTC+3 в червні)
-  // 5 червня 2026, 18:00 Kyiv = 15:00 UTC
-  EVENT_DATE_UTC: new Date('2026-06-05T15:00:00Z'),
+  // 18 червня 2026, 18:00 Kyiv = 15:00 UTC
+  EVENT_DATE_UTC: new Date('2026-06-18T15:00:00Z'),
 
   // Telegram URL — also duplicated in index.html, update both
   // ⚠️ ЗАМІНИТИ ПІСЛЯ — посилання на Telegram бота/чат, куди веде CTA
@@ -160,4 +160,4 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
    7. LOG VERSION
    ============================================ */
 
-console.log('%c YASKO · LIVE-SHOW · 05.06.26 ', 'background:#fdd506;color:#0a0504;padding:6px 10px;font-family:monospace;font-weight:bold;letter-spacing:.18em');
+console.log('%c YASKO · LIVE-SHOW · 18.06.26 ', 'background:#fdd506;color:#0a0504;padding:6px 10px;font-family:monospace;font-weight:bold;letter-spacing:.18em');
